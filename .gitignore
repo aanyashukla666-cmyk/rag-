@@ -1,4 +1,9 @@
 *.pyc
 .DS_Store
 backup
-chroma
+chroma.venv/
+__pycache__/
+.env
+.streamlit/secrets.toml
+chroma/
+chroma_hf/
